@@ -24,6 +24,9 @@
 - [Carlow & Kilkenny](https://maherelectrical.ie/areas/carlow-kilkenny/): Carlow Town, Graiguecullen, north Kilkenny.
 
 ## Projects
+- [7.7kW Solar PV & 10kWh Battery, Mountmellick](https://maherelectrical.ie/projects/solar-mountmellick.html): 17x 455W Jinko panels, 5kW Solis S6 inverter and 10kWh Dyness battery on an existing home (November 2026).
+- [Zappi 7kW EV Charger, Mountmellick](https://maherelectrical.ie/projects/zappi-mountmellick.html): White Zappi 7kW tethered charger with Harvi energy monitoring and solar-compatible eco mode (November 2026).
+- [Log Cabin & Garden Lighting, Mountmellick](https://maherelectrical.ie/projects/garden-lighting-mountmellick.html): Cabin wall lights, fence uplighting and spike lights, with the cabin wiring certified (November 2026).
 - [Solar PV & Zappi EV Charger, Portlaoise](https://maherelectrical.ie/projects/solar-portlaoise.html): 10x 455W panels, 5kW inverter, 5kWh battery and Zappi 7kW charger on a new build.
 
 ## Contact

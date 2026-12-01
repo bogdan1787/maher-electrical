@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://maherelectrical.ie/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -27,12 +27,12 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/solar-pv/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://maherelectrical.ie/projects/Solar/767268930-1200.jpg</image:loc>
-      <image:title>Zappi 7kW EV charger charging on solar power — Portlaoise project by Maher Electrical</image:title>
+      <image:loc>https://maherelectrical.ie/projects/Solar-Mountmellick/solar-feature-1200.jpg</image:loc>
+      <image:title>17 panel 7.7kW solar PV array on a home in Mountmellick — Maher Electrical</image:title>
     </image:image>
   </url>
   <url>
@@ -181,12 +181,20 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/projects/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://maherelectrical.ie/projects/Solar/767268930-1200.jpg</image:loc>
-      <image:title>Zappi 7kW EV charger charging on solar power — Portlaoise project by Maher Electrical</image:title>
+      <image:loc>https://maherelectrical.ie/projects/Solar-Mountmellick/solar-feature-1200.jpg</image:loc>
+      <image:title>7.7kW solar PV system with 10kWh battery in Mountmellick — Maher Electrical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Zappi-Mountmellick/zappi-charging-1200.jpg</image:loc>
+      <image:title>Zappi 7kW EV charger installation in Mountmellick — Maher Electrical</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Garden-Lighting/cabin-lighting-1200.jpg</image:loc>
+      <image:title>Log cabin and garden lighting project in Mountmellick — Maher Electrical</image:title>
     </image:image>
   </url>
   <url>
@@ -213,6 +221,60 @@
     <image:image>
       <image:loc>https://maherelectrical.ie/projects/Solar/766194664-1200.jpg</image:loc>
       <image:title>Portlaoise home running on 100% solar power</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/projects/solar-mountmellick.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Solar-Mountmellick/solar-feature-1200.jpg</image:loc>
+      <image:title>17x 455W rooftop solar PV array in Mountmellick, Co. Laois</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Solar-Mountmellick/inverter-battery-1200.jpg</image:loc>
+      <image:title>Solis S6 inverter and 10kWh Dyness battery in Mountmellick</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Solar-Mountmellick/battery-detail-1200.jpg</image:loc>
+      <image:title>Solis inverter, isolation and Dyness battery installed by Maher Electrical</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/projects/zappi-mountmellick.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Zappi-Mountmellick/zappi-charging-1200.jpg</image:loc>
+      <image:title>Zappi 7kW EV charger charging a car in Mountmellick</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Zappi-Mountmellick/zappi-charger-1200.jpg</image:loc>
+      <image:title>White Zappi 7kW tethered home charger in Mountmellick</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Zappi-Mountmellick/harvi-sensor-1200.jpg</image:loc>
+      <image:title>MyEnergi Harvi energy sensor installed at the meter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/projects/garden-lighting-mountmellick.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Garden-Lighting/cabin-lighting-1200.jpg</image:loc>
+      <image:title>Log cabin lit with warm LED wall lights in Mountmellick</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Garden-Lighting/garden-uplighting-1200.jpg</image:loc>
+      <image:title>Garden fence panels lit by spike uplighters in Mountmellick</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maherelectrical.ie/projects/Garden-Lighting/spike-light-1200.jpg</image:loc>
+      <image:title>Outdoor spike light washing light up a timber fence panel</image:title>
     </image:image>
   </url>
 </urlset>
