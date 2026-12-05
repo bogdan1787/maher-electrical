@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/solar-pv/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -36,20 +36,68 @@
     </image:image>
   </url>
   <url>
+    <loc>https://maherelectrical.ie/solar-pv/laois/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/solar-pv/offaly/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/solar-pv/portlaoise/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/solar-pv/tullamore/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/solar-pv/athy/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/solar-pv/kildare/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maherelectrical.ie/ev-chargers/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://maherelectrical.ie/ev-chargers/portlaoise/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maherelectrical.ie/ev-chargers/kildare/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maherelectrical.ie/rewiring/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://maherelectrical.ie/fuse-board/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -79,7 +127,7 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/guides/solar-grant/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -97,7 +145,7 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/areas/laois/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -109,7 +157,7 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/areas/portlaoise/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -139,7 +187,7 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/areas/tullamore/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -157,7 +205,7 @@
   </url>
   <url>
     <loc>https://maherelectrical.ie/areas/kildare/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
