@@ -1,5 +1,275 @@
 # Active Context
 
+## Code Changes (2026-12-05 16:41:05)
+
+### Added Files
+- .github\scripts\indexnow.py
+- .github\workflows\indexnow.yml
+- areas\abbeyleix\index.html
+- areas\athy\index.html
+- areas\birr\index.html
+- areas\carlow\index.html
+- areas\carlow-kilkenny\index.html
+- areas\edenderry\index.html
+- areas\kildare\index.html
+- areas\laois\index.html
+- areas\mountmellick\index.html
+- areas\mountrath\index.html
+- areas\offaly\index.html
+- areas\portarlington\index.html
+- areas\portlaoise\index.html
+- areas\tullamore\index.html
+- areas.css
+- commercial-electrical\index.html
+- emergency-electrician\index.html
+- ev-chargers\index.html
+- fuse-board\index.html
+- guides\electrician-costs\index.html
+- guides\ev-charger-grant\index.html
+- guides\index.html
+- guides\solar-grant\index.html
+- index.html
+- industrial-electrical\index.html
+- inspections\index.html
+- projects\garden-lighting-mountmellick.html
+- projects\index.html
+- projects\solar-mountmellick.html
+- projects\solar-portlaoise.html
+- projects\zappi-mountmellick.html
+- projects.css
+- rewiring\index.html
+- script.js
+- sitemap.xml
+- solar-pv\index.html
+- style.css
+- style.min.css
+
+
+## Code Changes (2026-12-02 18:27:07)
+
+### Added Files
+- .github\scripts\indexnow.py
+- .github\workflows\indexnow.yml
+- areas\abbeyleix\index.html
+- areas\athy\index.html
+- areas\birr\index.html
+- areas\carlow\index.html
+- areas\carlow-kilkenny\index.html
+- areas\edenderry\index.html
+- areas\kildare\index.html
+- areas\laois\index.html
+- areas\mountmellick\index.html
+- areas\mountrath\index.html
+- areas\offaly\index.html
+- areas\portarlington\index.html
+- areas\portlaoise\index.html
+- areas\tullamore\index.html
+- areas.css
+- commercial-electrical\index.html
+- emergency-electrician\index.html
+- ev-chargers\index.html
+- fuse-board\index.html
+- guides\electrician-costs\index.html
+- guides\ev-charger-grant\index.html
+- guides\index.html
+- guides\solar-grant\index.html
+- index.html
+- industrial-electrical\index.html
+- inspections\index.html
+- projects\garden-lighting-mountmellick.html
+- projects\index.html
+- projects\solar-mountmellick.html
+- projects\solar-portlaoise.html
+- projects\zappi-mountmellick.html
+- projects.css
+- rewiring\index.html
+- script.js
+- sitemap.xml
+- solar-pv\index.html
+- style.css
+- style.min.css
+
+
+## Code Changes (2026-12-02 09:13:24)
+
+### Added Files
+- .github\scripts\indexnow.py
+- .github\workflows\indexnow.yml
+- areas\abbeyleix\index.html
+- areas\athy\index.html
+- areas\birr\index.html
+- areas\carlow\index.html
+- areas\carlow-kilkenny\index.html
+- areas\edenderry\index.html
+- areas\kildare\index.html
+- areas\laois\index.html
+- areas\mountmellick\index.html
+- areas\mountrath\index.html
+- areas\offaly\index.html
+- areas\portarlington\index.html
+- areas\portlaoise\index.html
+- areas\tullamore\index.html
+- areas.css
+- commercial-electrical\index.html
+- emergency-electrician\index.html
+- ev-chargers\index.html
+- fuse-board\index.html
+- guides\electrician-costs\index.html
+- guides\ev-charger-grant\index.html
+- guides\index.html
+- guides\solar-grant\index.html
+- index.html
+- industrial-electrical\index.html
+- inspections\index.html
+- projects\garden-lighting-mountmellick.html
+- projects\index.html
+- projects\solar-mountmellick.html
+- projects\solar-portlaoise.html
+- projects\zappi-mountmellick.html
+- projects.css
+- rewiring\index.html
+- script.js
+- sitemap.xml
+- solar-pv\index.html
+- style.css
+- style.min.css
+
+
+## Code Changes (2026-12-02 04:15:39)
+
+### Added Files
+- .github\scripts\indexnow.py
+- .github\workflows\indexnow.yml
+- areas\abbeyleix\index.html
+- areas\athy\index.html
+- areas\birr\index.html
+- areas\carlow\index.html
+- areas\carlow-kilkenny\index.html
+- areas\edenderry\index.html
+- areas\kildare\index.html
+- areas\laois\index.html
+- areas\mountmellick\index.html
+- areas\mountrath\index.html
+- areas\offaly\index.html
+- areas\portarlington\index.html
+- areas\portlaoise\index.html
+- areas\tullamore\index.html
+- areas.css
+- commercial-electrical\index.html
+- emergency-electrician\index.html
+- ev-chargers\index.html
+- fuse-board\index.html
+- guides\electrician-costs\index.html
+- guides\ev-charger-grant\index.html
+- guides\index.html
+- guides\solar-grant\index.html
+- index.html
+- industrial-electrical\index.html
+- inspections\index.html
+- projects\garden-lighting-mountmellick.html
+- projects\index.html
+- projects\solar-mountmellick.html
+- projects\solar-portlaoise.html
+- projects\zappi-mountmellick.html
+- projects.css
+- rewiring\index.html
+- script.js
+- sitemap.xml
+- solar-pv\index.html
+- style.css
+- style.min.css
+
+
+## Code Changes (2026-12-02 00:31:29)
+
+### Added Files
+- .github\scripts\indexnow.py
+- .github\workflows\indexnow.yml
+- areas\abbeyleix\index.html
+- areas\athy\index.html
+- areas\birr\index.html
+- areas\carlow\index.html
+- areas\carlow-kilkenny\index.html
+- areas\edenderry\index.html
+- areas\kildare\index.html
+- areas\laois\index.html
+- areas\mountmellick\index.html
+- areas\mountrath\index.html
+- areas\offaly\index.html
+- areas\portarlington\index.html
+- areas\portlaoise\index.html
+- areas\tullamore\index.html
+- areas.css
+- commercial-electrical\index.html
+- emergency-electrician\index.html
+- ev-chargers\index.html
+- fuse-board\index.html
+- guides\electrician-costs\index.html
+- guides\ev-charger-grant\index.html
+- guides\index.html
+- guides\solar-grant\index.html
+- index.html
+- industrial-electrical\index.html
+- inspections\index.html
+- projects\garden-lighting-mountmellick.html
+- projects\index.html
+- projects\solar-mountmellick.html
+- projects\solar-portlaoise.html
+- projects\zappi-mountmellick.html
+- projects.css
+- rewiring\index.html
+- script.js
+- sitemap.xml
+- solar-pv\index.html
+- style.css
+- style.min.css
+
+
+## Code Changes (2026-12-01 21:32:15)
+
+### Added Files
+- .github\scripts\indexnow.py
+- .github\workflows\indexnow.yml
+- areas\abbeyleix\index.html
+- areas\athy\index.html
+- areas\birr\index.html
+- areas\carlow\index.html
+- areas\carlow-kilkenny\index.html
+- areas\edenderry\index.html
+- areas\kildare\index.html
+- areas\laois\index.html
+- areas\mountmellick\index.html
+- areas\mountrath\index.html
+- areas\offaly\index.html
+- areas\portarlington\index.html
+- areas\portlaoise\index.html
+- areas\tullamore\index.html
+- areas.css
+- commercial-electrical\index.html
+- emergency-electrician\index.html
+- ev-chargers\index.html
+- fuse-board\index.html
+- guides\electrician-costs\index.html
+- guides\ev-charger-grant\index.html
+- guides\index.html
+- guides\solar-grant\index.html
+- index.html
+- industrial-electrical\index.html
+- inspections\index.html
+- projects\garden-lighting-mountmellick.html
+- projects\index.html
+- projects\solar-mountmellick.html
+- projects\solar-portlaoise.html
+- projects\zappi-mountmellick.html
+- projects.css
+- rewiring\index.html
+- script.js
+- sitemap.xml
+- solar-pv\index.html
+- style.css
+- style.min.css
+
+
 ## Code Changes (2026-12-01 — Facebook work refresh)
 
 ### Added Files
