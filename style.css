@@ -1403,3 +1403,241 @@ a.contact-card:hover {
   .featured-image { min-height: 340px; }
   .featured-content { padding: 32px 24px; }
 }
+
+/* ==========================================================================
+   December seasonal layer (activated by christmas.js)
+   Injected markup only exists during December; styles here are inert for
+   the rest of the year. Motion is disabled under prefers-reduced-motion.
+   ========================================================================== */
+
+html.is-christmas { scroll-padding-top: calc(var(--nav-h) + 52px); }
+
+/* String of lights hung beneath the navbar */
+.xmas-garland {
+  position: fixed;
+  top: calc(var(--nav-h) - 2px);
+  left: 50%;
+  z-index: 990;
+  display: flex;
+  width: max-content;
+  height: 56px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.xmas-swag {
+  position: relative;
+  flex: 0 0 240px;
+  width: 240px;
+  height: 52px;
+}
+
+.xmas-swag-wire {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 240px;
+  height: 40px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.xmas-wire {
+  fill: none;
+  stroke: rgba(170, 200, 232, 0.4);
+  stroke-width: 1.4;
+}
+
+/* Tiny current pulses chasing along the cable, echoing the navbar current */
+.xmas-wire-current {
+  fill: none;
+  stroke: #7DF9FF;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-dasharray: 24 300;
+  stroke-dashoffset: 0;
+  opacity: 0;
+  filter: drop-shadow(0 0 4px rgba(125, 249, 255, 0.9));
+  animation: xmas-current 2.2s linear var(--xmas-delay, 0s) infinite;
+}
+
+@keyframes xmas-current {
+  0% { stroke-dashoffset: 0; opacity: 0; }
+  6% { opacity: 0.95; }
+  40% { opacity: 0.95; }
+  50%, 100% { stroke-dashoffset: -330; opacity: 0; }
+}
+
+/* Individual bulbs */
+.xmas-bulb {
+  position: absolute;
+  width: 10px;
+  height: 14px;
+  margin-left: -5px;
+  border-radius: 50% 50% 46% 46% / 58% 58% 42% 42%;
+  background:
+    radial-gradient(circle at 36% 30%, rgba(255, 255, 255, 0.95) 0 12%, rgba(255, 255, 255, 0.35) 24%, transparent 48%),
+    var(--xmas-bulb, #ffd166);
+  box-shadow:
+    0 0 6px var(--xmas-glow, rgba(255, 209, 102, 0.85)),
+    0 0 14px var(--xmas-glow, rgba(255, 209, 102, 0.85));
+  transform-origin: 50% 0;
+  animation:
+    xmas-sway var(--xmas-sway, 5s) ease-in-out var(--xmas-sway-delay, 0s) infinite alternate,
+    xmas-twinkle var(--xmas-dur, 3s) ease-in-out var(--xmas-delay, 0s) infinite;
+}
+
+/* Soft bloom halo */
+.xmas-bulb::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--xmas-glow, rgba(255, 209, 102, 0.85)) 0%, transparent 66%);
+  opacity: 0.32;
+  pointer-events: none;
+}
+
+/* Socket cap that grips the cable */
+.xmas-bulb::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 6px;
+  height: 5px;
+  margin-left: -3px;
+  border-radius: 2px 2px 1px 1px;
+  background: linear-gradient(180deg, #4a586a, #1b2430);
+  box-shadow: 0 0 0 1px rgba(190, 215, 240, 0.16);
+}
+
+.xmas-bulb--blue { --xmas-bulb: #2b9cff; --xmas-glow: rgba(30, 144, 255, 0.95); }
+.xmas-bulb--cyan { --xmas-bulb: #8ffbff; --xmas-glow: rgba(125, 249, 255, 0.9); }
+.xmas-bulb--gold { --xmas-bulb: #ffd166; --xmas-glow: rgba(255, 201, 74, 0.9); }
+.xmas-bulb--warm { --xmas-bulb: #fff0c9; --xmas-glow: rgba(255, 233, 176, 0.85); }
+.xmas-bulb--red { --xmas-bulb: #ff5964; --xmas-glow: rgba(255, 77, 90, 0.9); }
+.xmas-bulb--green { --xmas-bulb: #4fe08e; --xmas-glow: rgba(53, 208, 127, 0.9); }
+
+@keyframes xmas-sway {
+  from { transform: rotate(-3.5deg); }
+  to { transform: rotate(3.5deg); }
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% { opacity: 1; }
+  42% { opacity: 0.52; }
+  64% { opacity: 0.88; }
+  78% { opacity: 0.62; }
+}
+
+/* Snowfall canvas (injected only when motion is allowed) */
+.xmas-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 985;
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+/* Homepage hero greeting */
+.xmas-greeting {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  max-width: 100%;
+  margin: 0 auto 16px;
+  padding: 7px 18px;
+  border: 1px solid rgba(255, 217, 138, 0.42);
+  border-radius: 999px;
+  background:
+    linear-gradient(180deg, rgba(255, 217, 138, 0.1), rgba(255, 217, 138, 0.02)),
+    rgba(9, 15, 24, 0.78);
+  color: #FFE9B8;
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  box-shadow: 0 0 18px rgba(255, 201, 74, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.xmas-greeting-text { min-width: 0; }
+
+.xmas-greeting-icon {
+  flex: 0 0 auto;
+  display: inline-block;
+  color: #FFD166;
+  font-size: 0.85em;
+  text-shadow: 0 0 8px rgba(255, 201, 74, 0.9), 0 0 16px rgba(255, 201, 74, 0.5);
+  animation: xmas-sparkle 2.8s ease-in-out infinite;
+}
+
+.xmas-greeting-icon:nth-child(3) { animation-delay: -1.4s; }
+
+@keyframes xmas-sparkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.82); }
+}
+
+/* Footer greeting */
+.footer .xmas-footer {
+  margin-top: 18px;
+  color: #FFE3A3;
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 1.4px;
+  line-height: 1.6;
+  text-transform: uppercase;
+  text-shadow: 0 0 12px rgba(255, 201, 74, 0.28);
+}
+
+.xmas-star {
+  display: inline-block;
+  color: #FFD166;
+  text-shadow: 0 0 8px rgba(255, 209, 102, 0.85);
+  animation: xmas-sparkle 3.2s ease-in-out infinite;
+}
+
+.xmas-star:last-child { animation-delay: -1.6s; }
+
+@media (max-width: 480px) {
+  .xmas-greeting {
+    gap: 6px;
+    margin-top: 8px;
+    padding: 6px 13px;
+    font-size: 0.66rem;
+    letter-spacing: 1.1px;
+  }
+  .footer .xmas-footer {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb,
+  .xmas-wire-current,
+  .xmas-greeting-icon,
+  .xmas-star { animation: none; }
+  .xmas-wire-current { display: none; }
+  .xmas-bulb { opacity: 1; }
+  .xmas-snow { display: none; }
+}
+
+@media print {
+  .xmas-garland,
+  .xmas-snow { display: none; }
+}
