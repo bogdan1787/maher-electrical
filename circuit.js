@@ -157,4 +157,64 @@
   window.addEventListener('load', requestUpdate);
 
   requestUpdate();
+
+  /* Energy flow tabs (Featured Project): pick a stage to light its path and show its spec */
+  function initEnergyFlow(flow) {
+    var tabs = Array.prototype.slice.call(flow.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) return;
+
+    var panels = tabs.map(function (tab) {
+      return document.getElementById(tab.getAttribute('aria-controls'));
+    });
+    var wires = Array.prototype.slice.call(flow.querySelectorAll('.energy-wire'));
+
+    function select(index, moveFocus) {
+      tabs.forEach(function (tab, i) {
+        var active = i === index;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.tabIndex = active ? 0 : -1;
+
+        if (panels[i]) {
+          panels[i].classList.toggle('is-active', active);
+          panels[i].tabIndex = active ? 0 : -1;
+          if (active) {
+            panels[i].removeAttribute('aria-hidden');
+          } else {
+            panels[i].setAttribute('aria-hidden', 'true');
+          }
+        }
+      });
+
+      wires.forEach(function (wire, i) {
+        wire.classList.toggle('is-energized', i < index);
+      });
+
+      flow.setAttribute('data-active', String(index));
+      if (moveFocus) tabs[index].focus();
+    }
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(i); });
+      tab.addEventListener('keydown', function (event) {
+        var next = null;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+          next = (i + 1) % tabs.length;
+        } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+          next = (i - 1 + tabs.length) % tabs.length;
+        } else if (event.key === 'Home') {
+          next = 0;
+        } else if (event.key === 'End') {
+          next = tabs.length - 1;
+        }
+        if (next === null) return;
+        event.preventDefault();
+        select(next, true);
+      });
+    });
+
+    select(0);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.energy-flow'), initEnergyFlow);
 })();

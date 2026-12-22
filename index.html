@@ -239,11 +239,54 @@
         <h3>7.7kW Solar PV &amp; 10kWh Battery</h3>
         <p class="featured-meta">Mountmellick, Co. Laois &middot; Retrofit &middot; November 10</p>
         <p>17x 455W Jinko panels, a 5kW Solis S6 inverter and 10kWh Dyness battery storage &mdash; all controlled and monitored from the app. This Mountmellick home runs well into the night on its own solar power.</p>
-        <div class="featured-specs">
-          <span>17x 455W Panels</span>
-          <span>5kW Solis S6</span>
-          <span>10kWh Dyness</span>
-          <span>SEAI Registered</span>
+        <div class="energy-flow" data-active="0">
+          <div class="energy-track" role="tablist" aria-label="How the solar system works">
+            <button type="button" class="energy-node is-active" id="energy-tab-solar" role="tab" aria-selected="true" aria-controls="energy-panel-solar" tabindex="0">
+              <span class="energy-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+              </span>
+              <span class="energy-node-label">Solar PV</span>
+            </button>
+            <span class="energy-wire" aria-hidden="true"></span>
+            <button type="button" class="energy-node" id="energy-tab-inverter" role="tab" aria-selected="false" aria-controls="energy-panel-inverter" tabindex="-1">
+              <span class="energy-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M7 12c1.4 0 1.8-3 3.3-3s1.9 6 3.4 6 1.9-3 3.3-3"/></svg>
+              </span>
+              <span class="energy-node-label">Inverter</span>
+            </button>
+            <span class="energy-wire" aria-hidden="true"></span>
+            <button type="button" class="energy-node" id="energy-tab-battery" role="tab" aria-selected="false" aria-controls="energy-panel-battery" tabindex="-1">
+              <span class="energy-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><rect x="7" y="4.5" width="10" height="16" rx="2.2"/><path d="M10.2 2.8h3.6"/><path d="M12.8 8l-2.6 4.1h3.4l-2.9 4.4"/></svg>
+              </span>
+              <span class="energy-node-label">Battery</span>
+            </button>
+            <span class="energy-wire" aria-hidden="true"></span>
+            <button type="button" class="energy-node" id="energy-tab-home" role="tab" aria-selected="false" aria-controls="energy-panel-home" tabindex="-1">
+              <span class="energy-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11.2L12 4l8.5 7.2"/><path d="M5.8 10v9.5h12.4V10"/><path d="M10.2 19.5v-5.3h3.6v5.3"/></svg>
+              </span>
+              <span class="energy-node-label">Home</span>
+            </button>
+          </div>
+          <div class="energy-detail">
+            <div class="energy-panel is-active" id="energy-panel-solar" role="tabpanel" aria-labelledby="energy-tab-solar" tabindex="0">
+              <p class="energy-spec">17&times; 455W Jinko panels</p>
+              <p class="energy-desc">7.7kW roof array &mdash; strong low-light output for Irish weather.</p>
+            </div>
+            <div class="energy-panel" id="energy-panel-inverter" role="tabpanel" aria-labelledby="energy-tab-inverter" tabindex="0" aria-hidden="true">
+              <p class="energy-spec">5kW Solis S6 hybrid</p>
+              <p class="energy-desc">Converts the array&rsquo;s output and manages battery charging.</p>
+            </div>
+            <div class="energy-panel" id="energy-panel-battery" role="tabpanel" aria-labelledby="energy-tab-battery" tabindex="0" aria-hidden="true">
+              <p class="energy-spec">10kWh Dyness battery</p>
+              <p class="energy-desc">Stores surplus daytime solar for the evening and night.</p>
+            </div>
+            <div class="energy-panel" id="energy-panel-home" role="tabpanel" aria-labelledby="energy-tab-home" tabindex="0" aria-hidden="true">
+              <p class="energy-spec">Powered day &amp; night</p>
+              <p class="energy-desc">The home runs into the night on its own solar, tracked in the app.</p>
+            </div>
+          </div>
         </div>
         <div class="hero-buttons featured-buttons">
           <a href="projects/solar-mountmellick.html" class="btn btn-primary">View Project</a>
